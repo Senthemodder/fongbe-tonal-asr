@@ -1,0 +1,50 @@
+# Trained weights & archives (hosted on Hugging Face: generallyjustmina/fongbe-tonal-asr)
+*.onnx
+*.onnx.data
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.npz
+*.npy
+*.arpa
+*.pkl
+*.pkl.gz
+*.zip
+*.tar
+*.tar.gz
+
+# Datasets & audio (NEVER commit competition audio or transcripts!)
+data/
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.csv
+*.tsv
+*.parquet
+
+# Secrets & environment
+.env
+.env.*
+*token*
+*secret*
+*kaggle*.json
+credentials*.json
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+Thumbs.db
+logs/
+runs/
+weights/
+.cache/
